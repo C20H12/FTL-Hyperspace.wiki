@@ -123,7 +123,7 @@ type `GL_TexVertex`
 Contains graphical functions  
 All below methods are static, so they are to be called with the `.` operator.
 
-## Methods
+### Methods
 
 - `void AddTexVertices(std::vector<GL_TexVertex> *vec, float x1, float y1, float u1, float v1, float x2, float y2, float u2, float v2)`
 
@@ -253,6 +253,7 @@ Contains functions for writing text to the screen
 **Note**: The `fontSize` argument is not the literal font size, it needs to be a font ID.  
 See `fonts.png` inside the hyperspace zip folder
 
+### Methods
 - `Pointf easy_measurePrintLines(int fontSize, float x, float y, int line_length, const std::string &text)`
 
 - `int easy_measureWidth(int fontSize, const std::string &text)`
