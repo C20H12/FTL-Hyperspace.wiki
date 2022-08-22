@@ -1,4 +1,4 @@
-Methods for rendering graphical objects to the screen.
+Contains methods for rendering graphical objects to the screen and properties related to graphics.
 
 All calls are under `Graphics`
 
